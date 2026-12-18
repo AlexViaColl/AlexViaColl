@@ -1,6 +1,5 @@
 # Hi there, I am Alex Via 👋
 - 👀 I’m interested in systems programming, graphics and game development
-- 🎥 I stream on [twitch](https://www.twitch.tv/alex86_64)
 - 📝 Check out my [blog](https://www.alexvia.com/)
 - 📫 Send me an [email](mailto:alexviacoll@gmail.com)
 
